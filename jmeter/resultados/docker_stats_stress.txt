@@ -1,0 +1,608 @@
+13:01:11
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;0.19%;52.59MiB / 15.5GiB
+medagenda-mongo-1;3.48%;82.14MiB / 15.5GiB
+13:01:17
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;0.20%;52.68MiB / 15.5GiB
+medagenda-mongo-1;0.86%;82.14MiB / 15.5GiB
+13:01:24
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.53%;52.9MiB / 15.5GiB
+medagenda-mongo-1;1.26%;82.31MiB / 15.5GiB
+13:01:30
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;65.49%;58.14MiB / 15.5GiB
+medagenda-mongo-1;3.52%;82.32MiB / 15.5GiB
+13:01:36
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;86.33%;65.14MiB / 15.5GiB
+medagenda-mongo-1;75.15%;82.32MiB / 15.5GiB
+13:01:42
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;70.22%;72.98MiB / 15.5GiB
+medagenda-mongo-1;7.29%;82.32MiB / 15.5GiB
+13:01:48
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;45.55%;86.14MiB / 15.5GiB
+medagenda-mongo-1;49.11%;82.43MiB / 15.5GiB
+13:01:54
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;32.94%;88.31MiB / 15.5GiB
+medagenda-mongo-1;101.01%;82.35MiB / 15.5GiB
+13:02:01
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;54.39%;90.54MiB / 15.5GiB
+medagenda-mongo-1;48.05%;176.2MiB / 15.5GiB
+13:02:07
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;36.17%;90.64MiB / 15.5GiB
+medagenda-mongo-1;126.24%;232.2MiB / 15.5GiB
+13:02:13
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;37.48%;90.48MiB / 15.5GiB
+medagenda-mongo-1;6.11%;82.36MiB / 15.5GiB
+13:02:19
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;31.92%;90.86MiB / 15.5GiB
+medagenda-mongo-1;11.13%;82.36MiB / 15.5GiB
+13:02:25
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;60.95%;91.04MiB / 15.5GiB
+medagenda-mongo-1;8.09%;82.37MiB / 15.5GiB
+13:02:31
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;35.85%;91.27MiB / 15.5GiB
+medagenda-mongo-1;5.79%;82.36MiB / 15.5GiB
+13:02:38
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;35.83%;91.47MiB / 15.5GiB
+medagenda-mongo-1;10.19%;82.36MiB / 15.5GiB
+13:02:44
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;26.81%;91.7MiB / 15.5GiB
+medagenda-mongo-1;8.63%;82.36MiB / 15.5GiB
+13:02:50
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;28.34%;91.78MiB / 15.5GiB
+medagenda-mongo-1;9.62%;82.36MiB / 15.5GiB
+13:02:56
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;19.94%;92.12MiB / 15.5GiB
+medagenda-mongo-1;10.82%;82.38MiB / 15.5GiB
+13:03:02
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;37.93%;91.85MiB / 15.5GiB
+medagenda-mongo-1;11.51%;82.36MiB / 15.5GiB
+13:03:08
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;56.77%;92.09MiB / 15.5GiB
+medagenda-mongo-1;9.85%;82.36MiB / 15.5GiB
+13:03:14
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;21.08%;92.69MiB / 15.5GiB
+medagenda-mongo-1;10.55%;82.37MiB / 15.5GiB
+13:03:21
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;43.34%;92.18MiB / 15.5GiB
+medagenda-mongo-1;11.31%;82.41MiB / 15.5GiB
+13:03:27
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;87.82%;93.23MiB / 15.5GiB
+medagenda-mongo-1;11.33%;82.53MiB / 15.5GiB
+13:03:33
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;87.06%;94.19MiB / 15.5GiB
+medagenda-mongo-1;9.85%;82.74MiB / 15.5GiB
+13:03:39
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;112.28%;95.88MiB / 15.5GiB
+medagenda-mongo-1;143.50%;240.2MiB / 15.5GiB
+13:03:45
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;46.62%;95.61MiB / 15.5GiB
+medagenda-mongo-1;90.80%;228.5MiB / 15.5GiB
+13:03:51
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;72.91%;96.02MiB / 15.5GiB
+medagenda-mongo-1;43.50%;131.4MiB / 15.5GiB
+13:03:57
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;47.53%;96.06MiB / 15.5GiB
+medagenda-mongo-1;15.31%;83.38MiB / 15.5GiB
+13:04:04
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;54.07%;95.88MiB / 15.5GiB
+medagenda-mongo-1;13.79%;83.46MiB / 15.5GiB
+13:04:10
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;74.30%;95.63MiB / 15.5GiB
+medagenda-mongo-1;22.69%;83.37MiB / 15.5GiB
+13:04:16
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;75.41%;96.32MiB / 15.5GiB
+medagenda-mongo-1;13.43%;83.7MiB / 15.5GiB
+13:04:22
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;61.18%;96.46MiB / 15.5GiB
+medagenda-mongo-1;20.54%;83.9MiB / 15.5GiB
+13:04:28
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;63.59%;96.02MiB / 15.5GiB
+medagenda-mongo-1;18.94%;83.89MiB / 15.5GiB
+13:04:34
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;54.38%;96.43MiB / 15.5GiB
+medagenda-mongo-1;13.82%;83.9MiB / 15.5GiB
+13:04:41
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;55.00%;97.7MiB / 15.5GiB
+medagenda-mongo-1;12.65%;83.98MiB / 15.5GiB
+13:04:47
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;89.46%;97.64MiB / 15.5GiB
+medagenda-mongo-1;47.88%;83.98MiB / 15.5GiB
+13:04:53
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;49.46%;98.02MiB / 15.5GiB
+medagenda-mongo-1;113.15%;84MiB / 15.5GiB
+13:04:59
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;42.09%;97.29MiB / 15.5GiB
+medagenda-mongo-1;140.43%;243.6MiB / 15.5GiB
+13:05:05
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;46.73%;97.51MiB / 15.5GiB
+medagenda-mongo-1;91.32%;83.99MiB / 15.5GiB
+13:05:11
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;72.51%;99.06MiB / 15.5GiB
+medagenda-mongo-1;67.29%;183.9MiB / 15.5GiB
+13:05:18
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;65.84%;99.2MiB / 15.5GiB
+medagenda-mongo-1;14.51%;86.88MiB / 15.5GiB
+13:05:24
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.03%;102MiB / 15.5GiB
+medagenda-mongo-1;9.36%;84.04MiB / 15.5GiB
+13:05:30
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.51%;102.6MiB / 15.5GiB
+medagenda-mongo-1;13.32%;85.65MiB / 15.5GiB
+13:05:36
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.20%;103.1MiB / 15.5GiB
+medagenda-mongo-1;14.60%;86.16MiB / 15.5GiB
+13:05:42
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.40%;104.3MiB / 15.5GiB
+medagenda-mongo-1;15.06%;86.75MiB / 15.5GiB
+13:05:48
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.23%;110.2MiB / 15.5GiB
+medagenda-mongo-1;19.02%;87.05MiB / 15.5GiB
+13:05:54
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;79.21%;108.6MiB / 15.5GiB
+medagenda-mongo-1;30.73%;88.62MiB / 15.5GiB
+13:06:00
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;122.68%;113.1MiB / 15.5GiB
+medagenda-mongo-1;29.51%;89.16MiB / 15.5GiB
+13:06:07
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.74%;119.7MiB / 15.5GiB
+medagenda-mongo-1;24.44%;89.24MiB / 15.5GiB
+13:06:13
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;78.55%;117.6MiB / 15.5GiB
+medagenda-mongo-1;30.45%;89.22MiB / 15.5GiB
+13:06:19
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;92.87%;126.1MiB / 15.5GiB
+medagenda-mongo-1;24.67%;89.23MiB / 15.5GiB
+13:06:25
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;81.92%;153.3MiB / 15.5GiB
+medagenda-mongo-1;54.48%;89.23MiB / 15.5GiB
+13:06:31
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.78%;176.9MiB / 15.5GiB
+medagenda-mongo-1;33.70%;89.27MiB / 15.5GiB
+13:06:37
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.34%;142.8MiB / 15.5GiB
+medagenda-mongo-1;162.31%;240.5MiB / 15.5GiB
+13:06:44
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;116.38%;134.5MiB / 15.5GiB
+medagenda-mongo-1;163.00%;246.4MiB / 15.5GiB
+13:06:50
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.04%;135.1MiB / 15.5GiB
+medagenda-mongo-1;28.80%;89.3MiB / 15.5GiB
+13:06:56
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;94.08%;146.7MiB / 15.5GiB
+medagenda-mongo-1;27.22%;89.31MiB / 15.5GiB
+13:07:02
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.79%;144.5MiB / 15.5GiB
+medagenda-mongo-1;30.15%;89.52MiB / 15.5GiB
+13:07:08
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;85.03%;147MiB / 15.5GiB
+medagenda-mongo-1;29.24%;89.69MiB / 15.5GiB
+13:07:14
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;97.78%;160.3MiB / 15.5GiB
+medagenda-mongo-1;26.47%;89.75MiB / 15.5GiB
+13:07:20
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;112.32%;148.6MiB / 15.5GiB
+medagenda-mongo-1;27.57%;89.75MiB / 15.5GiB
+13:07:26
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.37%;149.3MiB / 15.5GiB
+medagenda-mongo-1;36.66%;90.81MiB / 15.5GiB
+13:07:32
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.18%;150.2MiB / 15.5GiB
+medagenda-mongo-1;62.57%;92.96MiB / 15.5GiB
+13:07:38
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.22%;152.9MiB / 15.5GiB
+medagenda-mongo-1;87.53%;93.02MiB / 15.5GiB
+13:07:44
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.42%;168.8MiB / 15.5GiB
+medagenda-mongo-1;132.14%;93.23MiB / 15.5GiB
+13:07:50
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.04%;186.8MiB / 15.5GiB
+medagenda-mongo-1;134.31%;256.2MiB / 15.5GiB
+13:07:56
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.98%;175.1MiB / 15.5GiB
+medagenda-mongo-1;126.04%;248.1MiB / 15.5GiB
+13:08:02
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.96%;118.3MiB / 15.5GiB
+medagenda-mongo-1;70.49%;239.1MiB / 15.5GiB
+13:08:08
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;108.15%;129.2MiB / 15.5GiB
+medagenda-mongo-1;22.09%;97.37MiB / 15.5GiB
+13:08:14
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.34%;129.5MiB / 15.5GiB
+medagenda-mongo-1;23.45%;95.94MiB / 15.5GiB
+13:08:20
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.00%;140.4MiB / 15.5GiB
+medagenda-mongo-1;22.02%;96.61MiB / 15.5GiB
+13:08:26
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.33%;143.1MiB / 15.5GiB
+medagenda-mongo-1;21.16%;97.38MiB / 15.5GiB
+13:08:32
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.76%;142.9MiB / 15.5GiB
+medagenda-mongo-1;7.23%;97.91MiB / 15.5GiB
+13:08:39
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.13%;142.9MiB / 15.5GiB
+medagenda-mongo-1;3.93%;97.94MiB / 15.5GiB
+13:08:45
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;107.30%;143.5MiB / 15.5GiB
+medagenda-mongo-1;59.58%;97.99MiB / 15.5GiB
+13:08:51
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;128.86%;153MiB / 15.5GiB
+medagenda-mongo-1;167.67%;98.06MiB / 15.5GiB
+13:08:57
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;110.08%;153.7MiB / 15.5GiB
+medagenda-mongo-1;157.05%;247.9MiB / 15.5GiB
+13:09:03
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.40%;162.3MiB / 15.5GiB
+medagenda-mongo-1;62.35%;168.9MiB / 15.5GiB
+13:09:09
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.66%;187.4MiB / 15.5GiB
+medagenda-mongo-1;30.60%;98.92MiB / 15.5GiB
+13:09:15
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;108.86%;187.2MiB / 15.5GiB
+medagenda-mongo-1;28.36%;99.79MiB / 15.5GiB
+13:09:21
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.88%;190.4MiB / 15.5GiB
+medagenda-mongo-1;33.85%;100.5MiB / 15.5GiB
+13:09:27
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.86%;193.9MiB / 15.5GiB
+medagenda-mongo-1;31.26%;101MiB / 15.5GiB
+13:09:33
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.44%;194MiB / 15.5GiB
+medagenda-mongo-1;11.53%;101.8MiB / 15.5GiB
+13:09:39
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.81%;195.8MiB / 15.5GiB
+medagenda-mongo-1;13.25%;101.9MiB / 15.5GiB
+13:09:45
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.33%;196.5MiB / 15.5GiB
+medagenda-mongo-1;12.03%;101.9MiB / 15.5GiB
+13:09:51
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.66%;191.6MiB / 15.5GiB
+medagenda-mongo-1;18.85%;102MiB / 15.5GiB
+13:09:57
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;122.75%;132.2MiB / 15.5GiB
+medagenda-mongo-1;20.13%;102MiB / 15.5GiB
+13:10:03
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.04%;132.2MiB / 15.5GiB
+medagenda-mongo-1;32.90%;102.1MiB / 15.5GiB
+13:10:09
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;107.92%;135.4MiB / 15.5GiB
+medagenda-mongo-1;76.67%;102.1MiB / 15.5GiB
+13:10:15
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.77%;135.6MiB / 15.5GiB
+medagenda-mongo-1;128.11%;102.1MiB / 15.5GiB
+13:10:22
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.44%;143MiB / 15.5GiB
+medagenda-mongo-1;154.43%;268.8MiB / 15.5GiB
+13:10:28
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;102.26%;141.9MiB / 15.5GiB
+medagenda-mongo-1;124.71%;261.3MiB / 15.5GiB
+13:10:34
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.80%;141.7MiB / 15.5GiB
+medagenda-mongo-1;90.09%;253MiB / 15.5GiB
+13:10:40
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.71%;141.8MiB / 15.5GiB
+medagenda-mongo-1;84.89%;245.9MiB / 15.5GiB
+13:10:46
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.10%;143MiB / 15.5GiB
+medagenda-mongo-1;41.40%;106.2MiB / 15.5GiB
+13:10:52
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;107.08%;157.7MiB / 15.5GiB
+medagenda-mongo-1;27.94%;102.4MiB / 15.5GiB
+13:10:58
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.01%;179.8MiB / 15.5GiB
+medagenda-mongo-1;29.43%;102.4MiB / 15.5GiB
+13:11:04
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.29%;180.2MiB / 15.5GiB
+medagenda-mongo-1;30.89%;102.4MiB / 15.5GiB
+13:11:10
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.17%;197.6MiB / 15.5GiB
+medagenda-mongo-1;25.84%;102.5MiB / 15.5GiB
+13:11:16
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.94%;193.3MiB / 15.5GiB
+medagenda-mongo-1;30.01%;102.4MiB / 15.5GiB
+13:11:22
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.36%;194.6MiB / 15.5GiB
+medagenda-mongo-1;28.74%;102.6MiB / 15.5GiB
+13:11:28
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.40%;190.9MiB / 15.5GiB
+medagenda-mongo-1;28.40%;102.7MiB / 15.5GiB
+13:11:34
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;106.90%;191.1MiB / 15.5GiB
+medagenda-mongo-1;28.99%;102.5MiB / 15.5GiB
+13:11:40
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.36%;192.8MiB / 15.5GiB
+medagenda-mongo-1;66.58%;102.6MiB / 15.5GiB
+13:11:46
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.44%;180.4MiB / 15.5GiB
+medagenda-mongo-1;109.30%;102.9MiB / 15.5GiB
+13:11:52
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.46%;180.4MiB / 15.5GiB
+medagenda-mongo-1;155.34%;270.2MiB / 15.5GiB
+13:11:58
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.66%;181.4MiB / 15.5GiB
+medagenda-mongo-1;147.31%;261.7MiB / 15.5GiB
+13:12:04
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;127.37%;188.7MiB / 15.5GiB
+medagenda-mongo-1;83.76%;249MiB / 15.5GiB
+13:12:10
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;104.28%;188.7MiB / 15.5GiB
+medagenda-mongo-1;19.35%;104.1MiB / 15.5GiB
+13:12:17
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.14%;188.8MiB / 15.5GiB
+medagenda-mongo-1;16.72%;103.9MiB / 15.5GiB
+13:12:23
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;101.26%;189.8MiB / 15.5GiB
+medagenda-mongo-1;8.71%;103.9MiB / 15.5GiB
+13:12:29
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;100.57%;190.3MiB / 15.5GiB
+medagenda-mongo-1;2.38%;103.9MiB / 15.5GiB
+13:12:35
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;100.52%;190.6MiB / 15.5GiB
+medagenda-mongo-1;2.91%;103.9MiB / 15.5GiB
+13:12:41
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;100.44%;190.9MiB / 15.5GiB
+medagenda-mongo-1;5.86%;104MiB / 15.5GiB
+13:12:47
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;105.73%;169.3MiB / 15.5GiB
+medagenda-mongo-1;27.70%;103.9MiB / 15.5GiB
+13:12:53
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;108.94%;122MiB / 15.5GiB
+medagenda-mongo-1;32.16%;103.9MiB / 15.5GiB
+13:12:59
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;107.86%;153.5MiB / 15.5GiB
+medagenda-mongo-1;31.09%;103.9MiB / 15.5GiB
+13:13:05
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;124.80%;178MiB / 15.5GiB
+medagenda-mongo-1;91.07%;104MiB / 15.5GiB
+13:13:11
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;108.60%;178.7MiB / 15.5GiB
+medagenda-mongo-1;164.06%;116.6MiB / 15.5GiB
+13:13:17
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;107.44%;186.8MiB / 15.5GiB
+medagenda-mongo-1;153.82%;257.1MiB / 15.5GiB
+13:13:23
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;103.69%;185MiB / 15.5GiB
+medagenda-mongo-1;63.08%;199.1MiB / 15.5GiB
+13:13:29
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;29.00%;185.1MiB / 15.5GiB
+medagenda-mongo-1;7.85%;104MiB / 15.5GiB
+13:13:35
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;27.07%;185.3MiB / 15.5GiB
+medagenda-mongo-1;8.95%;104MiB / 15.5GiB
+13:13:41
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;36.99%;185.3MiB / 15.5GiB
+medagenda-mongo-1;13.36%;104MiB / 15.5GiB
+13:13:47
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;21.90%;185.3MiB / 15.5GiB
+medagenda-mongo-1;6.78%;104MiB / 15.5GiB
+13:13:53
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;23.92%;185.7MiB / 15.5GiB
+medagenda-mongo-1;8.05%;104.2MiB / 15.5GiB
+13:14:00
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;28.78%;186MiB / 15.5GiB
+medagenda-mongo-1;9.13%;104MiB / 15.5GiB
+13:14:06
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;27.99%;186.5MiB / 15.5GiB
+medagenda-mongo-1;9.23%;104MiB / 15.5GiB
+13:14:12
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;24.90%;187MiB / 15.5GiB
+medagenda-mongo-1;7.04%;104MiB / 15.5GiB
+13:14:18
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;24.60%;187.5MiB / 15.5GiB
+medagenda-mongo-1;6.59%;104MiB / 15.5GiB
+13:14:24
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;34.05%;188.4MiB / 15.5GiB
+medagenda-mongo-1;11.21%;104.3MiB / 15.5GiB
+13:14:30
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;25.98%;189MiB / 15.5GiB
+medagenda-mongo-1;8.62%;104.1MiB / 15.5GiB
+13:14:36
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;23.05%;194MiB / 15.5GiB
+medagenda-mongo-1;7.76%;104.1MiB / 15.5GiB
+13:14:42
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;26.06%;150.2MiB / 15.5GiB
+medagenda-mongo-1;17.81%;104.1MiB / 15.5GiB
+13:14:48
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;23.00%;150.2MiB / 15.5GiB
+medagenda-mongo-1;49.40%;104.1MiB / 15.5GiB
+13:14:54
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;32.23%;108.9MiB / 15.5GiB
+medagenda-mongo-1;91.22%;104.1MiB / 15.5GiB
+13:15:00
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;28.47%;109MiB / 15.5GiB
+medagenda-mongo-1;141.60%;146.1MiB / 15.5GiB
+13:15:06
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;22.00%;108.4MiB / 15.5GiB
+medagenda-mongo-1;129.95%;261.1MiB / 15.5GiB
+13:15:12
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;27.09%;108.4MiB / 15.5GiB
+medagenda-mongo-1;91.34%;252.2MiB / 15.5GiB
+13:15:18
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;25.66%;108.4MiB / 15.5GiB
+medagenda-mongo-1;44.57%;199.2MiB / 15.5GiB
+13:15:24
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;28.32%;108.4MiB / 15.5GiB
+medagenda-mongo-1;16.55%;108.2MiB / 15.5GiB
+13:15:30
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;25.17%;107.7MiB / 15.5GiB
+medagenda-mongo-1;6.97%;104.4MiB / 15.5GiB
+13:15:36
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;46.70%;107.6MiB / 15.5GiB
+medagenda-mongo-1;9.20%;104.1MiB / 15.5GiB
+13:15:43
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;17.81%;107.7MiB / 15.5GiB
+medagenda-mongo-1;5.97%;104.1MiB / 15.5GiB
+13:15:49
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;21.09%;107.7MiB / 15.5GiB
+medagenda-mongo-1;7.08%;104.1MiB / 15.5GiB
+13:15:55
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;30.73%;107.7MiB / 15.5GiB
+medagenda-mongo-1;9.46%;104.1MiB / 15.5GiB
+13:16:01
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;32.82%;107.1MiB / 15.5GiB
+medagenda-mongo-1;10.48%;104.4MiB / 15.5GiB
+13:16:07
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;25.49%;107.1MiB / 15.5GiB
+medagenda-mongo-1;6.48%;104.4MiB / 15.5GiB
+13:16:13
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;26.07%;107.2MiB / 15.5GiB
+medagenda-mongo-1;7.64%;104.1MiB / 15.5GiB
+13:16:19
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;5.35%;107.1MiB / 15.5GiB
+medagenda-mongo-1;2.69%;104.1MiB / 15.5GiB
+13:16:25
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;0.32%;107.1MiB / 15.5GiB
+medagenda-mongo-1;0.72%;104.1MiB / 15.5GiB
+13:16:31
+medagenda-web-1;0.00%;7.141MiB / 15.5GiB
+medagenda-api-1;0.23%;107.1MiB / 15.5GiB
+medagenda-mongo-1;3.24%;104.1MiB / 15.5GiB
